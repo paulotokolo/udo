@@ -8,7 +8,7 @@ import { ArrowRight, Mail, Phone, Calendar, Zap } from "lucide-react";
 
 const CTASection = () => {
   return (
-    <section className="py-24 bg-gradient-to-b from-background to-gray-950/40 relative overflow-hidden">
+    <section className="py-24 bg-gradient-to-b from-background to-gray-100 relative overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0">
         <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500/5 rounded-full blur-3xl" />
@@ -28,11 +28,11 @@ const CTASection = () => {
               </div>
               
               <h2 className="text-4xl md:text-5xl font-bold font-space-grotesk leading-tight">
-                <span className="text-white drop-shadow-lg">
+                <span className="text-gray-900">
                   Transform Your
                 </span>
                 <br />
-                <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
                   Community&apos;s Mobility
                 </span>
               </h2>

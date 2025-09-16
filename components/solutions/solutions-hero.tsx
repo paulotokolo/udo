@@ -8,7 +8,7 @@ import Link from "next/link";
 
 const SolutionsHero = () => {
   return (
-    <section className="pt-24 pb-16 bg-gradient-to-br from-background via-background to-blue-950/20 relative overflow-hidden">
+    <section className="pt-24 pb-16 bg-gradient-to-br from-background via-background to-blue-50 relative overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl animate-pulse" />
@@ -23,11 +23,11 @@ const SolutionsHero = () => {
           </Badge>
           
           <h1 className="text-4xl md:text-6xl font-bold font-space-grotesk mb-6 leading-tight">
-            <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+            <span className="text-gray-900">
               Transforming Mobility
             </span>
             <br />
-            <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
               Across Africa
             </span>
           </h1>

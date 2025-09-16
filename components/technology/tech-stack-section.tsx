@@ -65,7 +65,7 @@ const TechStackSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-b from-purple-950/20 to-background">
+    <section className="py-24 bg-gradient-to-b from-gray-50 to-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <Badge variant="secondary" className="mb-4 px-4 py-2">
@@ -73,25 +73,25 @@ const TechStackSection = () => {
             Technology Stack
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold font-space-grotesk mb-6">
-            <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+            <span className="text-gray-900">
               Enterprise-Grade
             </span>
             <br />
-            <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
               Technology Platform
             </span>
           </h2>
         </div>
 
         <Tabs defaultValue="mobile" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-8 bg-gray-900/50 backdrop-blur-sm">
+          <TabsList className="grid w-full h-fit grid-cols-2 md:grid-cols-4 mb-8 bg-gray-100 backdrop-blur-sm">
             {stacks.map((stack) => {
               const Icon = stack.icon;
               return (
                 <TabsTrigger 
                   key={stack.id} 
                   value={stack.id}
-                  className="flex items-center space-x-2 py-4 data-[state=active]:bg-gradient-to-r data-[state=active]:from-purple-600 data-[state=active]:to-cyan-500"
+                  className="flex items-center space-x-2 py-4 data-[state=active]:bg-gradient-to-r data-[state=active]:from-blue-600 data-[state=active]:to-green-500"
                 >
                   <Icon className="w-4 h-4" />
                   <span className="hidden sm:inline text-xs">{stack.title}</span>

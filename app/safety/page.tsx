@@ -72,11 +72,11 @@ export default function SafetyPage() {
               </Badge>
               
               <h1 className="text-4xl md:text-6xl font-bold font-space-grotesk mb-6 leading-tight">
-                <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+                <span className="text-gray-900">
                   Your Safety is Our
                 </span>
                 <br />
-                <span className="bg-gradient-to-r from-red-400 to-orange-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent">
                   Top Priority
                 </span>
               </h1>
@@ -145,7 +145,7 @@ export default function SafetyPage() {
         </section>
 
         {/* Compliance Section */}
-        <section className="py-24 bg-gradient-to-b from-background to-gray-950/20">
+        <section className="py-24 bg-gradient-to-b from-background to-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold font-space-grotesk mb-6">

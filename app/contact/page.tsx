@@ -103,11 +103,11 @@ export default function ContactPage() {
               </Badge>
               
               <h1 className="text-4xl md:text-6xl font-bold font-space-grotesk mb-6 leading-tight">
-                <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+                <span className="text-gray-900">
                   Let&apos;s Transform
                 </span>
                 <br />
-                <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
                   Your Community
                 </span>
               </h1>
@@ -162,7 +162,7 @@ export default function ContactPage() {
         </section>
 
         {/* Contact Form */}
-        <section className="py-24 bg-gradient-to-b from-background to-gray-950/20">
+        <section className="py-24 bg-gradient-to-b from-background to-gray-50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <Card className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20">
               <CardContent className="p-8">
@@ -247,7 +247,7 @@ export default function ContactPage() {
         </section>
 
         {/* Office Locations */}
-        <section className="py-24 bg-gradient-to-b from-gray-950/20 to-background">
+        <section className="py-24 bg-gradient-to-b from-gray-50 to-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold font-space-grotesk mb-6">

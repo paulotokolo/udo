@@ -99,7 +99,7 @@ const TechnologySection = () => {
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-b from-background to-gray-950/20">
+    <section className="py-24 bg-gradient-to-b from-background to-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="text-center mb-16">
@@ -108,11 +108,11 @@ const TechnologySection = () => {
             Technology Stack
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold font-space-grotesk mb-6">
-            <span className="text-white drop-shadow-lg">
+            <span className="text-gray-900">
               World-Class Technology
             </span>
             <br />
-            <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
               African-Built Solutions
             </span>
           </h2>
@@ -124,7 +124,7 @@ const TechnologySection = () => {
 
         {/* Technology tabs */}
         <Tabs defaultValue="fleet" className="mb-16">
-          <TabsList className="grid w-full grid-cols-1 md:grid-cols-3 mb-8 bg-gray-900/50 backdrop-blur-sm">
+          <TabsList className="grid w-full grid-cols-1 md:grid-cols-3 mb-6 bg-gray-900/50 h-fit backdrop-blur-sm">
             {techStacks.map((stack) => {
               const Icon = stack.icon;
               return (
@@ -141,7 +141,7 @@ const TechnologySection = () => {
           </TabsList>
 
           {techStacks.map((stack) => (
-            <TabsContent key={stack.id} value={stack.id} className="space-y-8">
+            <TabsContent key={stack.id} value={stack.id} className="space-y-6 mt-0">
               {/* Stack overview */}
               <Card className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10">
                 <CardContent className="p-8">

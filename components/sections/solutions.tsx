@@ -85,7 +85,7 @@ const SolutionsSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-b from-gray-950/20 to-background">
+    <section className="py-24 bg-gradient-to-b from-gray-50 to-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="text-center mb-16">
@@ -94,11 +94,11 @@ const SolutionsSection = () => {
             Our Solutions
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold font-space-grotesk mb-6">
-            <span className="text-white drop-shadow-lg">
+            <span className="text-gray-900">
               Mobility Solutions for
             </span>
             <br />
-            <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
               Every Community
             </span>
           </h2>

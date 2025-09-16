@@ -18,7 +18,7 @@ const HeroSection = () => {
   }, [texts.length]);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-blue-950/20">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-blue-50">
       {/* Animated background elements */}
       <div className="absolute inset-0">
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl animate-pulse" />
@@ -27,13 +27,13 @@ const HeroSection = () => {
       </div>
 
       {/* Grid pattern overlay */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.02)_1px,transparent_1px)] bg-[size:100px_100px] opacity-20" />
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(0,0,0,.02)_1px,transparent_1px),linear-gradient(90deg,rgba(0,0,0,.02)_1px,transparent_1px)] bg-[size:100px_100px] opacity-20" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="space-y-8">
           {/* Badge */}
           <div className="flex justify-center">
-            <Badge variant="secondary" className="px-4 py-2 text-sm font-medium bg-gradient-to-r from-blue-500/10 to-green-500/10 border-blue-500/20 text-blue-400">
+            <Badge variant="secondary" className="px-4 py-2 text-sm font-medium bg-gradient-to-r from-blue-500/15 to-green-500/15 border-blue-500/30 text-blue-700">
               <Zap className="w-4 h-4 mr-2" />
               Revolutionizing African Mobility
             </Badge>
@@ -42,11 +42,11 @@ const HeroSection = () => {
           {/* Main heading */}
           <div className="space-y-4">
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold font-space-grotesk leading-tight">
-              <span className="text-white drop-shadow-lg">
+              <span className="text-gray-900">
                 The Future of
               </span>
               <br />
-              <span className="bg-gradient-to-r from-blue-400 via-blue-500 to-green-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-600 via-blue-700 to-green-600 bg-clip-text text-transparent">
                 {texts[currentText]}
               </span>
             </h1>
@@ -66,11 +66,11 @@ const HeroSection = () => {
               { icon: Shield, label: "Safe & Secure", desc: "24/7 Monitoring" },
               { icon: Globe, label: "Pan-Africa", desc: "Expanding Fast" },
             ].map((item, index) => (
-              <div key={index} className="flex flex-col items-center p-4 rounded-xl bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-blue-500/30 transition-all duration-300 group">
-                <div className="p-3 rounded-full bg-gradient-to-r from-blue-500/20 to-green-500/20 group-hover:from-blue-500/30 group-hover:to-green-500/30 transition-all duration-300">
-                  <item.icon className="w-6 h-6 text-blue-400" />
+              <div key={index} className="flex flex-col items-center p-4 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200 hover:border-blue-500/50 hover:shadow-lg transition-all duration-300 group">
+                <div className="p-3 rounded-full bg-gradient-to-r from-blue-500/15 to-green-500/15 group-hover:from-blue-500/25 group-hover:to-green-500/25 transition-all duration-300">
+                  <item.icon className="w-6 h-6 text-blue-600" />
                 </div>
-                <h3 className="font-semibold text-sm mt-2">{item.label}</h3>
+                <h3 className="font-semibold text-sm mt-2 text-gray-900">{item.label}</h3>
                 <p className="text-xs text-muted-foreground">{item.desc}</p>
               </div>
             ))}

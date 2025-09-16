@@ -63,27 +63,47 @@ const Navigation = () => {
                 <Menu className="h-6 w-6" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-80">
-              <div className="flex flex-col space-y-6 mt-8">
-                {navItems.map((item) => {
-                  const Icon = item.icon;
-                  return (
-                    <Link
-                      key={item.name}
-                      href={item.href}
-                      onClick={() => setIsOpen(false)}
-                      className="flex items-center space-x-3 text-lg font-medium hover:text-blue-500 transition-colors"
-                    >
-                      <Icon className="h-5 w-5" />
-                      <span>{item.name}</span>
-                    </Link>
-                  );
-                })}
-                <div className="pt-6 space-y-3">
-                  <Button variant="outline" className="w-full" asChild>
+            <SheetContent side="right" className="w-80 bg-background border-l border-border">
+              <div className="flex flex-col h-full">
+                {/* Header */}
+                <div className="flex items-center space-x-3 py-6 border-b border-border">
+                  <div className="relative">
+                    <Car className="h-8 w-8 text-blue-600" />
+                    <div className="absolute -top-1 -right-1 h-3 w-3 bg-green-500 rounded-full animate-pulse" />
+                  </div>
+                  <span className="font-space-grotesk font-bold text-xl bg-gradient-to-r from-blue-600 to-green-500 bg-clip-text text-transparent">
+                    CHARIOTH
+                  </span>
+                </div>
+
+                {/* Navigation Links */}
+                <div className="flex-1 py-6">
+                  <div className="space-y-2">
+                    {navItems.map((item) => {
+                      const Icon = item.icon;
+                      return (
+                        <Link
+                          key={item.name}
+                          href={item.href}
+                          onClick={() => setIsOpen(false)}
+                          className="flex items-center space-x-4 px-4 py-3 text-lg font-medium hover:bg-gray-100 hover:text-blue-600 rounded-lg transition-all duration-200 group"
+                        >
+                          <div className="p-2 rounded-lg bg-gradient-to-r from-blue-500/10 to-green-500/10 group-hover:from-blue-500/20 group-hover:to-green-500/20 transition-all duration-200">
+                            <Icon className="h-5 w-5 text-blue-600" />
+                          </div>
+                          <span>{item.name}</span>
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Action Buttons */}
+                <div className="border-t border-border pt-6 space-y-3">
+                  <Button variant="outline" className="w-full text-lg py-6 border-blue-200 hover:bg-blue-50 hover:border-blue-300" asChild>
                     <Link href="/demo">Request Demo</Link>
                   </Button>
-                  <Button className="w-full bg-gradient-to-r from-blue-600 to-green-500 hover:from-blue-700 hover:to-green-600" asChild>
+                  <Button className="w-full text-lg py-6 bg-gradient-to-r from-blue-600 to-green-500 hover:from-blue-700 hover:to-green-600" asChild>
                     <Link href="/contact">Get Started</Link>
                   </Button>
                 </div>

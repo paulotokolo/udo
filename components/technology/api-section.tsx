@@ -14,11 +14,11 @@ const APISection = () => {
             Developer Platform
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold font-space-grotesk mb-6">
-            <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
+            <span className="text-gray-900">
               Build with Our
             </span>
             <br />
-            <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
               Open Platform
             </span>
           </h2>
