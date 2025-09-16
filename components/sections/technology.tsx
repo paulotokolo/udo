@@ -1,6 +1,5 @@
 "use client";
 
-import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { 
@@ -143,8 +142,8 @@ const TechnologySection = () => {
           {techStacks.map((stack) => (
             <TabsContent key={stack.id} value={stack.id} className="space-y-6 mt-0">
               {/* Stack overview */}
-              <Card className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10">
-                <CardContent className="p-8">
+              <div className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 rounded-lg">
+                <div className="p-8">
                   <div className="flex items-start space-x-6">
                     <div className="p-4 rounded-xl bg-gradient-to-r from-blue-500/20 to-green-500/20">
                       <stack.icon className="w-8 h-8 text-blue-400" />
@@ -156,19 +155,19 @@ const TechnologySection = () => {
                       </p>
                     </div>
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
 
               {/* Features grid */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {stack.features.map((feature, index) => {
                   const Icon = feature.icon;
                   return (
-                    <Card 
+                    <div 
                       key={index}
-                      className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-blue-500/30 transition-all duration-300 group"
+                      className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-blue-500/30 transition-all duration-300 group rounded-lg"
                     >
-                      <CardContent className="p-6">
+                      <div className="p-6">
                         <div className="space-y-4">
                           <div className="p-3 rounded-lg bg-gradient-to-r from-blue-500/10 to-green-500/10 w-fit group-hover:scale-110 transition-transform">
                             <Icon className="w-6 h-6 text-blue-400" />
@@ -178,8 +177,8 @@ const TechnologySection = () => {
                             {feature.description}
                           </p>
                         </div>
-                      </CardContent>
-                    </Card>
+                      </div>
+                    </div>
                   );
                 })}
               </div>
@@ -188,8 +187,8 @@ const TechnologySection = () => {
         </Tabs>
 
         {/* Architecture diagram placeholder */}
-        <Card className="mb-16 bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10">
-          <CardContent className="p-8">
+        <div className="mb-16 bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 rounded-lg">
+          <div className="p-8">
             <div className="text-center space-y-6">
               <h3 className="text-2xl font-bold">System Architecture</h3>
               <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
@@ -214,8 +213,8 @@ const TechnologySection = () => {
                 })}
               </div>
             </div>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
 
         {/* Tech specs */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">

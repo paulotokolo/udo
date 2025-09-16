@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Shield, Lock, Eye, FileCheck } from "lucide-react";
 
 const SecuritySection = () => {
@@ -47,11 +46,11 @@ const SecuritySection = () => {
           ].map((item, index) => {
             const Icon = item.icon;
             return (
-              <Card 
+              <div 
                 key={index}
-                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-purple-500/30 transition-all duration-300"
+                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-purple-500/30 transition-all duration-300 rounded-lg"
               >
-                <CardContent className="p-8 flex items-center space-x-6">
+                <div className="p-8 flex items-center space-x-6">
                   <div className="p-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-cyan-500/20 flex-shrink-0">
                     <Icon className="w-8 h-8 text-purple-400" />
                   </div>
@@ -59,8 +58,8 @@ const SecuritySection = () => {
                     <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
                     <p className="text-muted-foreground">{item.description}</p>
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>

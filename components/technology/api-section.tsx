@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Code, Book, Terminal, Users } from "lucide-react";
 import Link from "next/link";
@@ -47,18 +46,18 @@ const APISection = () => {
           ].map((item, index) => {
             const Icon = item.icon;
             return (
-              <Card 
+              <div 
                 key={index}
-                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-purple-500/30 transition-all duration-300 text-center"
+                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-purple-500/30 transition-all duration-300 text-center rounded-lg"
               >
-                <CardContent className="p-8 space-y-4">
+                <div className="p-8 space-y-4">
                   <div className="p-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-cyan-500/20 w-fit mx-auto">
                     <Icon className="w-8 h-8 text-purple-400" />
                   </div>
                   <h3 className="text-xl font-semibold">{item.title}</h3>
                   <p className="text-muted-foreground">{item.description}</p>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>

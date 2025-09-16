@@ -2,7 +2,6 @@
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Zap, Car, Smartphone, Cloud, Shield, BarChart3 } from "lucide-react";
 import Link from "next/link";
 
@@ -75,17 +74,17 @@ const TechnologyHero = () => {
               };
               
               return (
-                <Card 
+                <div 
                   key={index}
-                  className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20 hover:border-purple-500/40 transition-all duration-300 group"
+                  className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-white/20 hover:border-purple-500/40 transition-all duration-300 group rounded-lg"
                 >
-                  <CardContent className="p-4 text-center space-y-3">
+                  <div className="p-4 text-center space-y-3">
                     <div className={`p-3 rounded-xl bg-gradient-to-r ${colors[tech.color as keyof typeof colors]} mx-auto w-fit group-hover:scale-110 transition-transform`}>
                       <Icon className="w-6 h-6" />
                     </div>
                     <h3 className="font-semibold text-sm">{tech.label}</h3>
-                  </CardContent>
-                </Card>
+                  </div>
+                </div>
               );
             })}
           </div>

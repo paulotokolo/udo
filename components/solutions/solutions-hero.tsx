@@ -2,7 +2,6 @@
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Globe, GraduationCap, Building2, MapPin } from "lucide-react";
 import Link from "next/link";
 
@@ -93,12 +92,12 @@ const SolutionsHero = () => {
             };
             
             return (
-              <Card 
+              <div 
                 key={index}
-                className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20 hover:border-blue-500/40 transition-all duration-300 group cursor-pointer"
+                className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-white/20 hover:border-blue-500/40 transition-all duration-300 group cursor-pointer rounded-lg"
                 onClick={() => window.location.href = solution.href}
               >
-                <CardContent className="p-6 space-y-4">
+                <div className="p-6 space-y-4">
                   <div className="flex items-center justify-between">
                     <Badge variant="outline" className="text-xs">
                       {solution.subtitle}
@@ -136,8 +135,8 @@ const SolutionsHero = () => {
                       <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                     </Link>
                   </Button>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>

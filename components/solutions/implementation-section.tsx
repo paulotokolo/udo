@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Calendar, Users, Settings, Rocket, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -101,8 +100,8 @@ const ImplementationSection = () => {
                   </div>
                   
                   {/* Content card */}
-                  <Card className={`w-full md:w-5/12 bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20 hover:border-blue-500/40 transition-all duration-300 ${isEven ? 'md:mr-auto' : 'md:ml-auto'}`}>
-                    <CardContent className="p-6 space-y-4">
+                  <div className={`w-full md:w-5/12 bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-white/20 hover:border-blue-500/40 transition-all duration-300 ${isEven ? 'md:mr-auto' : 'md:ml-auto'} rounded-lg`}>
+                    <div className="p-6 space-y-4">
                       <div className="flex items-center space-x-4 md:hidden">
                         <div className="p-3 rounded-lg bg-gradient-to-r from-blue-600 to-green-500">
                           <Icon className="w-6 h-6 text-white" />
@@ -133,8 +132,8 @@ const ImplementationSection = () => {
                           </li>
                         ))}
                       </ul>
-                    </CardContent>
-                  </Card>
+                    </div>
+                  </div>
                 </div>
               );
             })}
@@ -142,8 +141,8 @@ const ImplementationSection = () => {
         </div>
 
         {/* CTA */}
-        <Card className="bg-gradient-to-r from-blue-500/10 to-green-500/10 border-blue-500/20">
-          <CardContent className="p-8 text-center space-y-6">
+        <div className="bg-gradient-to-r from-blue-500/10 to-green-500/10 border border-blue-500/20 rounded-lg">
+          <div className="p-8 text-center space-y-6">
             <h3 className="text-2xl font-bold">Ready to Get Started?</h3>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Our implementation team is ready to help you transform your community&apos;s 
@@ -164,8 +163,8 @@ const ImplementationSection = () => {
                 <Link href="/contact">Contact Implementation Team</Link>
               </Button>
             </div>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
       </div>
     </section>
   );

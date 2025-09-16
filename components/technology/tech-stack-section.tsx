@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { 
   Car, 
@@ -105,8 +104,8 @@ const TechStackSection = () => {
             return (
               <TabsContent key={stack.id} value={stack.id}>
                 <div className="space-y-8">
-                  <Card className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20">
-                    <CardContent className="p-8">
+                  <div className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-white/20 rounded-lg">
+                    <div className="p-8">
                       <div className="flex items-center space-x-4 mb-4">
                         <div className="p-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-cyan-500/20">
                           <Icon className="w-8 h-8 text-purple-400" />
@@ -116,20 +115,20 @@ const TechStackSection = () => {
                           <p className="text-muted-foreground text-lg">{stack.description}</p>
                         </div>
                       </div>
-                    </CardContent>
-                  </Card>
+                    </div>
+                  </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {stack.technologies.map((tech, index) => (
-                      <Card 
+                      <div 
                         key={index}
-                        className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-purple-500/30 transition-all duration-300"
+                        className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-purple-500/30 transition-all duration-300 rounded-lg"
                       >
-                        <CardContent className="p-6">
+                        <div className="p-6">
                           <h4 className="font-semibold text-lg mb-2">{tech.name}</h4>
                           <p className="text-muted-foreground">{tech.description}</p>
-                        </CardContent>
-                      </Card>
+                        </div>
+                      </div>
                     ))}
                   </div>
                 </div>

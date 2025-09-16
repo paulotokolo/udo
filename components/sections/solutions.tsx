@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { 
   GraduationCap, 
@@ -115,11 +114,11 @@ const SolutionsSection = () => {
             const isReversed = index % 2 === 1;
             
             return (
-              <Card 
+              <div 
                 key={solution.id}
-                className="overflow-hidden bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-blue-500/30 transition-all duration-500"
+                className="overflow-hidden bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-blue-500/30 transition-all duration-500 rounded-lg"
               >
-                <CardContent className="p-0">
+                <div className="p-0">
                   <div className={`grid grid-cols-1 lg:grid-cols-2 gap-0 ${isReversed ? 'lg:grid-flow-col-dense' : ''}`}>
                     {/* Content side */}
                     <div className={`p-8 lg:p-12 flex flex-col justify-center ${isReversed ? 'lg:col-start-2' : ''}`}>
@@ -207,8 +206,8 @@ const SolutionsSection = () => {
                       </div>
                     </div>
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>

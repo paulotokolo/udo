@@ -1,6 +1,5 @@
 "use client";
 
-import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Zap, Users, Shield, BarChart3, Globe, Clock } from "lucide-react";
 
@@ -83,11 +82,11 @@ const SolutionsOverview = () => {
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
             return (
-              <Card 
+              <div 
                 key={index}
-                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10 hover:border-blue-500/30 transition-all duration-300 group"
+                className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 hover:border-blue-500/30 transition-all duration-300 group rounded-lg"
               >
-                <CardContent className="p-6 space-y-4">
+                <div className="p-6 space-y-4">
                   <div className={`p-3 rounded-xl bg-gradient-to-r ${getColorClasses(benefit.color)} w-fit group-hover:scale-110 transition-transform`}>
                     <Icon className="w-6 h-6" />
                   </div>
@@ -95,8 +94,8 @@ const SolutionsOverview = () => {
                   <p className="text-muted-foreground leading-relaxed">
                     {benefit.description}
                   </p>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>

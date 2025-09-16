@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Check, X } from "lucide-react";
 
 const ComparisonSection = () => {
@@ -72,8 +71,8 @@ const ComparisonSection = () => {
           </h2>
         </div>
 
-        <Card className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border-white/10">
-          <CardContent className="p-0">
+        <div className="bg-gradient-to-b from-white/5 to-white/0 backdrop-blur-sm border border-white/10 rounded-lg">
+          <div className="p-0">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
               {/* Headers */}
               <div className="p-6 border-b border-white/10 lg:border-r lg:border-b-0">
@@ -114,8 +113,8 @@ const ComparisonSection = () => {
                 </div>
               ))}
             </div>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,5 +1,4 @@
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
 import { Car, Zap, Battery, MapPin } from "lucide-react";
 
 const InfrastructureSection = () => {
@@ -51,11 +50,11 @@ const InfrastructureSection = () => {
           ].map((item, index) => {
             const Icon = item.icon;
             return (
-              <Card 
+              <div 
                 key={index}
-                className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border-white/20 hover:border-purple-500/40 transition-all duration-300 group"
+                className="bg-gradient-to-b from-white/10 to-white/5 backdrop-blur-sm border border-white/20 hover:border-purple-500/40 transition-all duration-300 group rounded-lg"
               >
-                <CardContent className="p-6 space-y-4">
+                <div className="p-6 space-y-4">
                   <div className="p-4 rounded-xl bg-gradient-to-r from-purple-500/20 to-cyan-500/20 w-fit group-hover:scale-110 transition-transform">
                     <Icon className="w-8 h-8 text-purple-400" />
                   </div>
@@ -69,8 +68,8 @@ const InfrastructureSection = () => {
                       </li>
                     ))}
                   </ul>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             );
           })}
         </div>
